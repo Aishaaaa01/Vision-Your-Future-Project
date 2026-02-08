@@ -1,0 +1,86 @@
+body {
+    background-color: black;
+}
+
+h2 {
+    color: white;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.form-control mx-auto mt-3 {
+    width: 80px;
+}
+
+.btn-success {
+    margin-top: 10px;
+    color: #ffffff;
+    background-color: #a01d6e;
+    border-radius: 5px;
+    width: 105px;
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      color: white;
+      /* Gradasi mewah */
+      background: linear-gradient(135deg, #000000, #a01d6e);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+/* Style the links inside the navigation bar */
+.topnav a {
+    float: right;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 15px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+    background-color: #ffffff;
+    color: black;
+    border-radius: 15px;
+}
+
+/* Add an active class to highlight the current page */
+.topnav a.active {
+    color: white;
+    background-color: black;
+}
+
+/* Hide the link that should open and close the topnav on small screens */
+.topnav .icon {
+    display: none;
+}
+
+footer {
+    background-color:#ffffff;
+    position:fixed;
+    left:0;
+    bottom:0px;
+    height:60px;
+    width:100%;
+    overflow:hidden;
+    text-align: center;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+    /* Gradasi mewah */
+    background: linear-gradient(135deg, #000000, #a01d6e);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  }
+

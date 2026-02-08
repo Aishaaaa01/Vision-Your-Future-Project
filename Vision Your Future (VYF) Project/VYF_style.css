@@ -1,0 +1,274 @@
+body {
+    background-color: #000000;
+}
+
+/* Container and Section */
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.logo {
+      height: 250px; /* tinggi div */
+      background: black; /* warna background */
+      display: flex;
+      justify-content: center; /* horizontal center */
+      align-items: center;     /* vertical center */
+}
+
+.section {
+    padding: 0.5rem 1rem 1rem 1rem;
+}
+
+.header {
+    background-color: #000000;
+    color: #b1649df1;
+    margin-bottom: 2rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+footer {
+    background-color:#ffffff;
+    position:fixed;
+    left:0;
+    bottom:0px;
+    height:60px;
+    width:100%;
+    overflow:hidden;
+    text-align: center;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+    /* Gradasi mewah */
+    background: linear-gradient(135deg, #000000, #a01d6e);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  }
+
+  h5 {
+    color: #ffffff;
+  }
+
+  .biografi {
+    color: white;
+  }
+
+/* Add a black background color to the top navigation */
+.topnav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      color: white;
+      /* Gradasi mewah */
+      background: linear-gradient(135deg, #000000, #a01d6e);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+/* Style the links inside the navigation bar */
+.topnav a {
+    float: right;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 15px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+    background-color: #ffffff;
+    color: black;
+    border-radius: 15px;
+}
+
+/* Add an active class to highlight the current page */
+.topnav a.active {
+    color: white;
+    background-color: black;
+}
+
+/* Hide the link that should open and close the topnav on small screens */
+.topnav .icon {
+    display: none;
+}
+
+/* When the screen is less than 600 pixels wide, hide all links, except for the first one ("Home"). Show the link that contains should open and close the topnav (.icon) */
+@media screen and (max-width: 600px) {
+    .topnav a:not(:first-child) {display: none;}
+    .topnav a.icon {
+        float: right;
+        display: block;
+    }
+}
+
+/* The "responsive" class is added to the topnav with JavaScript when the user clicks on the icon. This class makes the topnav look good on small screens (display the links vertically instead of horizontally) */
+@media screen and (max-width: 600px) {
+    .topnav.responsive {position: relative;}
+    .topnav.responsive a.icon {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+    .topnav.responsive a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+}
+
+/* Login Form Layout */
+
+.wrapper {
+	margin-top: 80px;
+	margin-bottom: 80px;
+}
+
+.form-signin {
+	max-width: 380px;
+	padding: 15px 35px 45px;
+	margin: 0 auto;
+	background: white;
+	border: 1px solid white;
+    border-radius: 20px;
+}
+
+.form-signin .form-signin-heading,
+.form-signin .checkbox {
+	margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-signin .checkbox {
+	font-weight: normal;
+}
+
+.form-signin .form-control {
+	position: relative;
+	font-size: 16px;
+	height: auto;
+	padding: 10px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.form-signin .form-control:focus {
+	z-index: 2;
+}
+
+.form-signin input[type="text"] {
+	margin-bottom: -1px;
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+.form-signin input[type="password"] {
+	margin-bottom: 20px;
+	border-top-left-radius: 0;
+	border-top-right-radius: 0;
+}
+
+
+/* Resume layout */
+.progress {
+    position: relative;
+    overflow: inherit;
+    height: 6px;
+    margin: 30px 0px 15px;
+    width: 100%;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.progress .progress-bar {
+    height: 6px;
+    background: #4896d6;
+    border-radius: 10px;
+}
+
+.progress .progress-bar-title {
+    position: absolute;
+    left: 0;
+    top: -30px;
+    color: #818181;
+    font-size: 16px;
+}
+
+.progress .progress-bar-number {
+    position: absolute;
+    right: 0;
+    color: #888888;
+    top: -30px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.media {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    color: white;
+}
+
+.media-body {
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+}
+
+.text-black {
+    color: #000000;
+}
+
+.font-weight-normal {
+    font-weight: 500 !important;
+    color: white;
+}
+.w-25 {
+    width: 25% !important;
+}
+.text-muted {
+    color: #b2b2b2 !important;
+}
+.mr-1, .mx-1 {
+    margin-right: 0.625rem !important;
+}
+
+.rating {
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.judul-about-biografi {
+    color: white;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 70px;
+}
+
+.button-homepage .btn-outline-secondary {
+color: white;
+background-color: rgb(172, 31, 118);
+text-align: center;
+margin: 0 auto;
+display: block;
+width: 160px;
+}
+
